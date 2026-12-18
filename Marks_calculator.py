@@ -1,4 +1,3 @@
-
 marks = {
     "Kannada": 57,
     "Maths": 41,
@@ -12,3 +11,4 @@ for subject, mark in marks.items():
     total = total + mark
 print("Total:", total)
 print("Average:", total / 5)
+
